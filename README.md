@@ -1,6 +1,6 @@
-### intannovak63 here — building small things 👋
+### Intan Novak here — building small things 👋
 
-Engineer, reader, and occasional writer of documentation — still learning in public. Based in Semarang.
+Engineer, reader, and occasional writer of documentation — still learning in public. Based in Semarang, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Engineer, reader, and occasional writer of documentation — still learning in p
         <li>🛠️ Tinkering with local-first apps and offline sync</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Erlang-fbbf24?style=for-the-badge&logo=erlang&logoColor=white" alt="Erlang" />
-        <img src="https://img.shields.io/badge/OTP-fbbf24?style=for-the-badge&logoColor=white" alt="OTP" />
-        <img src="https://img.shields.io/badge/Cowboy-fbbf24?style=for-the-badge&logoColor=white" alt="Cowboy" />
-        <img src="https://img.shields.io/badge/Ranch-fbbf24?style=for-the-badge&logoColor=white" alt="Ranch" />
+        <img src="https://img.shields.io/badge/HTML%2FCSS-61dda9?style=for-the-badge&logo=html5&logoColor=white" alt="HTML/CSS" />
+        <img src="https://img.shields.io/badge/Vite-61dda9?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/PostCSS-61dda9?style=for-the-badge&logoColor=white" alt="PostCSS" />
+        <img src="https://img.shields.io/badge/Alpine-61dda9?style=for-the-badge&logoColor=white" alt="Alpine" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Engineer, reader, and occasional writer of documentation — still learning in p
 
 **Currently**
 
-- 🧭 mapping a codebase I inherited
-- 🧹 deleting more than I add
-- 🌤️ a walk between deploys
+- 🐛 chasing a bug that only shows up on Fridays
+- 🧩 fitting one more piece into a side project
+- 🎮 retro games when the build breaks
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/intannovak63?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/intannovak63"><img src="https://img.shields.io/badge/GitHub-@intannovak63-fbbf24?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/intannovak63"><img src="https://img.shields.io/badge/GitHub-@intannovak63-61dda9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Glad you stopped by — always happy to pair on something concrete.</sub>
